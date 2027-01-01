@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-root="../">
+<!--
+  島嶼豆行 - 課程期末專題
+  AI 輔助說明：本頁的版面、樣式、程式與插圖由 AI（Claude）製作，由使用者提出需求並驗收
+  使用套件：jQuery 3.7.1（MIT）；字型：思源宋體 Noto Serif TC（SIL OFL 1.1）
+-->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>會員登入｜島嶼豆行</title>
+<meta name="description" content="會員登入">
+<link rel="icon" href="../images/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<div class="page-head"><div class="wrap"><h1>會員登入</h1></div></div>
+
+<div class="wrap narrow section"><form class="panel" id="login"><label class="field"><span>帳號 <em>*</em></span><input type="text" name="username" required maxlength="100" autocomplete="username" autofocus></label>
+<label class="field"><span>密碼 <em>*</em></span><input type="password" name="password" required maxlength="64" autocomplete="current-password"></label>
+<p class="error" role="alert"></p><button class="btn" style="width:100%">登入</button><p style="margin:18px 0 0;text-align:center">還不是會員？<a class="swap" href="register.html">註冊新帳號</a></p></form></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../js/jquery-3.7.1.min.js"></script>
+<script src="../js/demo-data.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-root="../">
+<!--
+  島嶼豆行 - 課程期末專題
+  AI 輔助說明：本頁的版面、樣式、程式與插圖由 AI（Claude）製作，由使用者提出需求並驗收
+  使用套件：jQuery 3.7.1（MIT）；字型：思源宋體 Noto Serif TC（SIL OFL 1.1）
+-->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>結帳｜島嶼豆行</title>
+<meta name="description" content="填寫收件資料">
+<link rel="icon" href="../images/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<div class="page-head"><div class="wrap"><h1>結帳</h1></div></div>
+
+<div class="wrap split" id="checkout" hidden><form class="panel" id="cform"><h2 style="margin-bottom:18px">收件資料</h2><div class="two"><label class="field"><span>收件人 <em>*</em></span><input type="text" name="receiver" required maxlength="50" autocomplete="name"></label>
+<label class="field"><span>電話 <em>*</em></span><input type="tel" name="tel" required maxlength="20" autocomplete="tel" placeholder="0912-345-678"></label>
+</div><label class="field"><span>收件地址 <em>*</em></span><input type="text" name="addr" required maxlength="200" autocomplete="street-address"></label>
+
+<fieldset class="pays"><legend>付款方式</legend><label><input type="radio" name="pay" value="貨到付款" checked>貨到付款</label><label><input type="radio" name="pay" value="ATM 轉帳">ATM 轉帳</label><label><input type="radio" name="pay" value="超商取貨付款">超商取貨付款</label></fieldset>
+<label class="field"><span>備註</span><textarea name="note" maxlength="200" style="min-height:70px"></textarea></label><p class="error" role="alert"></p><p class="small muted">課程示範網站，不會實際收款或出貨。收件資料只用於這筆訂單。</p></form><aside class="panel sum" id="sum"></aside></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../js/jquery-3.7.1.min.js"></script>
+<script src="../js/demo-data.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/cart.js"></script>
+</body>
+</html>

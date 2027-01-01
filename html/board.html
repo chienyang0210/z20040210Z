@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-root="../">
+<!--
+  島嶼豆行 - 課程期末專題
+  AI 輔助說明：本頁的版面、樣式、程式與插圖由 AI（Claude）製作，由使用者提出需求並驗收
+  使用套件：jQuery 3.7.1（MIT）；字型：思源宋體 Noto Serif TC（SIL OFL 1.1）
+-->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>留言板｜島嶼豆行</title>
+<meta name="description" content="留言板">
+<link rel="icon" href="../images/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<div class="page-head"><div class="wrap"><h1>留言板</h1><p>喝到喜歡的豆子，或有沖煮的問題，都可以在這裡聊。</p></div></div>
+
+<div class="wrap board"><form class="panel" id="board-form"><label class="field"><span>暱稱 <em>*</em></span><input type="text" name="nickname" required maxlength="30"></label>
+<label class="field"><span>留言內容 <em>*</em></span><textarea name="content" maxlength="500" required></textarea><small>留言會公開顯示，請不要留下電話或地址</small></label><p class="error" role="alert"></p><button class="btn" style="width:100%">發表留言</button></form><section id="messages" aria-live="polite"></section></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../js/jquery-3.7.1.min.js"></script>
+<script src="../js/demo-data.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/board.js"></script>
+</body>
+</html>

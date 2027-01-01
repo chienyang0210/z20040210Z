@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-root="../">
+<!--
+  島嶼豆行 - 課程期末專題
+  AI 輔助說明：本頁的版面、樣式、程式與插圖由 AI（Claude）製作，由使用者提出需求並驗收
+  使用套件：jQuery 3.7.1（MIT）；字型：思源宋體 Noto Serif TC（SIL OFL 1.1）
+-->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全部商品｜島嶼豆行</title>
+<meta name="description" content="依產地、烘焙度與風味挑選台灣咖啡">
+<link rel="icon" href="../images/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<div class="page-head"><div class="wrap"><h1>全部商品</h1><p>依產地、烘焙度與風味，找到適合你的那一杯。</p></div></div>
+
+<div class="wrap shop"><aside class="filters"><details open><summary>篩選條件</summary><form id="filters"></form></details></aside>
+<section><form class="searchbar" id="search" role="search"><input type="search" id="q" maxlength="50" placeholder="搜尋名稱、產地、風味，例如：阿里山 花香" aria-label="搜尋商品"><button class="btn" style="flex:none">搜尋</button></form>
+<div class="toolbar"><p id="count" class="muted" aria-live="polite"></p><select id="sort" aria-label="排序方式"><option value="">預設排序</option><option value="new">最新上架</option><option value="price_asc">價格由低到高</option><option value="price_desc">價格由高到低</option><option value="rating">評分最高</option></select></div><div id="list"></div></section></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../js/jquery-3.7.1.min.js"></script>
+<script src="../js/demo-data.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/products.js"></script>
+</body>
+</html>

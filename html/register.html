@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-root="../">
+<!--
+  島嶼豆行 - 課程期末專題
+  AI 輔助說明：本頁的版面、樣式、程式與插圖由 AI（Claude）製作，由使用者提出需求並驗收
+  使用套件：jQuery 3.7.1（MIT）；字型：思源宋體 Noto Serif TC（SIL OFL 1.1）
+-->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>加入會員｜島嶼豆行</title>
+<meta name="description" content="會員註冊">
+<link rel="icon" href="../images/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<div class="page-head"><div class="wrap"><h1>加入會員</h1><p>首購滿 NT$500 折 NT$100。</p></div></div>
+
+<div class="wrap section" style="max-width:760px"><form class="panel" id="register"><div class="two"><label class="field"><span>帳號 <em>*</em></span><input type="text" name="username" required pattern="[A-Za-z0-9_]{4,20}" title="4 到 20 個英文字母、數字或底線" maxlength="20" autocomplete="username"><small>4 到 20 個英文字母、數字或底線</small></label>
+<label class="field"><span>姓名 <em>*</em></span><input type="text" name="name" required maxlength="50" autocomplete="name"></label>
+<label class="field"><span>密碼 <em>*</em></span><input type="password" name="password" required minlength="8" maxlength="64" autocomplete="new-password"><small>至少 8 個字，包含英文與數字</small></label>
+
+<label class="field"><span>再輸入一次密碼 <em>*</em></span><input type="password" id="again" required autocomplete="new-password"></label><label class="field"><span>電子信箱 <em>*</em></span><input type="email" name="email" required maxlength="100" autocomplete="email"></label>
+<label class="field"><span>電話</span><input type="tel" name="tel" maxlength="20" autocomplete="tel" placeholder="0912-345-678"></label>
+<label class="field"><span>生日</span><input type="date" name="birth" ></label>
+<label class="field"><span>性別</span><select name="gender"><option>不透露</option><option>女</option><option>男</option></select></label>
+</div><label class="field"><span>地址</span><input type="text" name="addr" maxlength="200" autocomplete="street-address"><small>結帳時會自動帶入，可以之後再填</small></label>
+
+<label class="check"><input type="checkbox" name="agree" value="1" required><span>我已閱讀並同意<a href="privacy.html" target="_blank">個人資料蒐集告知事項</a></span></label><p class="error" role="alert"></p><button class="btn" style="width:100%">註冊</button><p style="margin:18px 0 0;text-align:center">已經有帳號？<a class="swap" href="login.html">登入</a></p></form></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../js/jquery-3.7.1.min.js"></script>
+<script src="../js/demo-data.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/auth.js"></script>
+</body>
+</html>

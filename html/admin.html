@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-root="../">
+<!--
+  島嶼豆行 - 課程期末專題
+  AI 輔助說明：本頁的版面、樣式、程式與插圖由 AI（Claude）製作，由使用者提出需求並驗收
+  使用套件：jQuery 3.7.1（MIT）；字型：思源宋體 Noto Serif TC（SIL OFL 1.1）
+-->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>後台管理｜島嶼豆行</title>
+<meta name="description" content="後台管理">
+<link rel="icon" href="../images/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<div class="page-head"><div class="wrap"><h1>後台管理</h1></div></div>
+
+<div class="wrap empty" id="denied" hidden><h2></h2><a class="btn" href="../index.html">回首頁</a></div>
+<div class="wrap" id="admin" hidden><div class="stats" id="stats"></div><div class="tabs" role="tablist"><button role="tab" data-tab="products">商品管理</button><button role="tab" data-tab="orders">訂單管理</button><button role="tab" data-tab="board">留言管理</button><button role="tab" data-tab="team">組員介紹</button></div>
+<div class="tab" id="tab-products"><p><button class="btn" id="new">新增商品</button></p><div class="table-wrap"><table><thead><tr><th>圖片</th><th>商品</th><th class="r">售價</th><th class="r">庫存</th><th>狀態</th><th>操作</th></tr></thead><tbody id="plist"></tbody></table></div></div>
+<div class="tab" id="tab-orders" hidden><div id="olist"></div></div><div class="tab" id="tab-board" hidden><div id="glist"></div></div><div class="tab" id="tab-team" hidden><div id="tlist"></div></div></div>
+<dialog class="big" id="pdialog"><form id="pform"><h2 id="ptitle" style="margin-bottom:16px"></h2><input type="hidden" name="pid"><input type="hidden" name="image">
+<div class="two"><label class="field"><span>商品名稱 <em>*</em></span><input type="text" name="name" required maxlength="100"></label>
+<label class="field"><span>類別 <em>*</em></span><select name="cid" id="cid"></select></label></div><label class="field"><span>一句話介紹</span><input type="text" name="subtitle" maxlength="150"></label>
+
+<div class="three"><label class="field"><span>售價 <em>*</em></span><input type="number" name="price" required min="1" max="1000000"></label>
+<label class="field"><span>庫存數量 <em>*</em></span><input type="number" name="stock" required min="0" max="100000"></label>
+<label class="field"><span>規格</span><input type="text" name="spec" maxlength="50" placeholder="半磅 227g"></label>
+</div>
+<div class="two"><label class="field"><span>狀態</span><select name="status"><option value="1">上架</option><option value="0">下架</option></select></label><label class="field"><span>首頁推薦</span><select name="featured"><option value="0">否</option><option value="1">是</option></select></label></div>
+<div class="row" style="margin-bottom:18px"><img class="preview" id="preview" alt="商品圖片預覽"><label><b>商品圖片</b><br><input type="file" id="file" accept="image/*"></label></div>
+<label class="field"><span>商品說明</span><textarea name="description" maxlength="2000"></textarea></label><label class="field"><span>沖煮或使用建議</span><input type="text" name="brew" maxlength="200"></label>
+
+<details style="margin-bottom:16px"><summary><b>咖啡資訊（器具不用填）</b></summary><div class="three" style="margin-top:12px"><label class="field"><span>產地</span><input type="text" name="origin" maxlength="50"></label>
+<label class="field"><span>海拔（公尺）</span><input type="number" name="altitude" min="1" max="4000"></label><label class="field"><span>品種</span><input type="text" name="variety" maxlength="80"></label>
+<label class="field"><span>處理法</span><input type="text" name="process" maxlength="50"></label>
+
+<label class="field"><span>烘焙度</span><select name="roast"><option value="">未設定</option><option value="1">淺焙</option><option value="2">淺中焙</option><option value="3">中焙</option><option value="4">中深焙</option><option value="5">深焙</option></select></label><label class="field"><span>風味類型</span><select name="flavor"><option value="">未設定</option><option>花香</option><option>果酸</option><option>蜜糖</option><option>堅果可可</option></select></label></div><label class="field"><span>風味描述</span><input type="text" name="notes" maxlength="150"></label>
+<div class="five"><label class="field"><span>酸</span><input type="number" name="acid" min="1" max="5"></label><label class="field"><span>甜</span><input type="number" name="sweet" min="1" max="5"></label><label class="field"><span>苦</span><input type="number" name="bitter" min="1" max="5"></label><label class="field"><span>醇厚</span><input type="number" name="body" min="1" max="5"></label><label class="field"><span>香氣</span><input type="number" name="aroma" min="1" max="5"></label></div></details>
+<p class="error" role="alert"></p><div class="row end"><button type="button" class="btn line" id="pclose">返回</button><button class="btn">儲存商品</button></div></form></dialog>
+</main>
+<footer id="site-footer"></footer>
+<script src="../js/jquery-3.7.1.min.js"></script>
+<script src="../js/demo-data.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/order.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>
