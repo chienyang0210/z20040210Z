@@ -1,0 +1,5 @@
+素材與套件來源
+- 商品圖、廣告圖、圖示：自製，由 AI（Claude）以程式繪製 SVG 後輸出，沒有使用外部圖片
+- 字型：Noto Serif TC（思源宋體），SIL Open Font License 1.1，https://github.com/google/fonts/tree/main/ofl/notoseriftc ，已擷取常用字
+- jQuery 3.7.1，MIT License，https://jquery.com
+- 商品、價格、海拔、評論與留言均為示範內容

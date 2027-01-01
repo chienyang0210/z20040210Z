@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-root="">
+<!--
+  島嶼豆行 - 課程期末專題
+  AI 輔助說明：本頁的版面、樣式、程式與插圖由 AI（Claude）製作，由使用者提出需求並驗收
+  使用套件：jQuery 3.7.1（MIT）；字型：思源宋體 Noto Serif TC（SIL OFL 1.1）
+-->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>島嶼豆行｜台灣精品咖啡</title>
+<meta name="description" content="台灣單品咖啡豆、濾掛與沖煮器具">
+<link rel="icon" href="images/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<section class="hero" aria-label="動態廣告"><div id="slides"></div><div class="hero-nav"><div class="wrap" id="dots"><button id="pause" class="small">暫停</button></div></div></section>
+<section class="section altitude"><div class="wrap"><div class="sec-head"><div><h1>從哪座山開始喝？</h1><p>海拔越高，果實熟得越慢，酸質與花香通常越明顯。點一個產地，看看那裡的咖啡。</p></div></div></div><div id="altitude" style="min-height:300px"></div></section>
+<section class="section"><div class="wrap"><div class="sec-head"><h2>店長推薦</h2><a class="btn line sm" href="html/products.html">看全部商品</a></div><div class="grid" id="featured"></div></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><div class="sec-head"><div><h2>依烘焙度挑選</h2><p>不確定喜歡什麼，就從中焙開始。</p></div></div><div class="roasts" id="roasts"></div></div></section>
+<section class="section perks"><div class="wrap"><div><h2>喝得越多，折得越多</h2><p style="margin-top:10px">新會員首購滿 NT$500 折 NT$100，全站滿 NT$1,000 免運。</p><a class="btn" href="html/register.html">加入會員</a></div><div class="tiers"><div><b>青豆會員</b>註冊即享<br><strong>首購折 100</strong></div><div><b>中焙會員</b>累積 NT$3,000<br><strong>95 折</strong></div><div><b>深焙會員</b>累積 NT$8,000<br><strong>9 折</strong></div></div></div></section>
+<section class="section" id="recent" hidden style="padding-bottom:0"><div class="wrap"><div class="sec-head"><h2>你最近看過</h2></div><div class="grid"></div></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

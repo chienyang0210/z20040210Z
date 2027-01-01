@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-root="../">
+<!--
+  島嶼豆行 - 課程期末專題
+  AI 輔助說明：本頁的版面、樣式、程式與插圖由 AI（Claude）製作，由使用者提出需求並驗收
+  使用套件：jQuery 3.7.1（MIT）；字型：思源宋體 Noto Serif TC（SIL OFL 1.1）
+-->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>會員中心｜島嶼豆行</title>
+<meta name="description" content="會員資料、訂單與評論紀錄">
+<link rel="icon" href="../images/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<div class="page-head"><div class="wrap"><h1>會員中心</h1></div></div>
+
+<div class="wrap" id="member" hidden><div class="tier-card" id="tier"></div><div class="tabs" role="tablist"><button role="tab" data-tab="profile">基本資料</button><button role="tab" data-tab="orders">歷史訂單</button><button role="tab" data-tab="reviews">評論紀錄</button><button role="tab" data-tab="safety">帳號安全</button></div>
+<div class="tab" id="tab-profile"><form class="panel" id="profile" style="max-width:760px"><p>帳號：<b id="username"></b></p><div class="two"><label class="field"><span>姓名 <em>*</em></span><input type="text" name="name" required maxlength="50"></label>
+<label class="field"><span>電子信箱 <em>*</em></span><input type="email" name="email" required maxlength="100"></label>
+<label class="field"><span>電話</span><input type="tel" name="tel" maxlength="20"></label>
+<label class="field"><span>生日</span><input type="date" name="birth" ></label>
+<label class="field"><span>性別</span><select name="gender"><option>不透露</option><option>女</option><option>男</option></select></label>
+</div><label class="field"><span>地址</span><input type="text" name="addr" maxlength="200"></label>
+<p class="error" role="alert"></p><button class="btn">儲存資料</button></form></div>
+<div class="tab" id="tab-orders" hidden></div><div class="tab" id="tab-reviews" hidden></div>
+<div class="tab" id="tab-safety" hidden><div class="two" style="gap:20px"><form class="panel" id="pw"><h3 style="margin-bottom:14px">修改密碼</h3><label class="field"><span>目前的密碼 <em>*</em></span><input type="password" name="old" required autocomplete="current-password"></label>
+<label class="field"><span>新密碼 <em>*</em></span><input type="password" name="password" required minlength="8" maxlength="64" autocomplete="new-password"><small>至少 8 個字，包含英文與數字</small></label>
+<p class="error" role="alert"></p><button class="btn">更新密碼</button></form>
+<form class="panel" id="del"><h3 style="margin-bottom:14px">刪除帳號</h3><p>會清除你的個人資料、購物車與評論，無法復原。</p><label class="field"><span>輸入密碼確認 <em>*</em></span><input type="password" name="password" required autocomplete="current-password"></label>
+<p class="error" role="alert"></p><button class="btn line">刪除帳號</button></form></div></div></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="../js/jquery-3.7.1.min.js"></script>
+<script src="../js/demo-data.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/order.js"></script>
+<script src="../js/member.js"></script>
+</body>
+</html>
